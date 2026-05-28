@@ -124,7 +124,7 @@ American University of Culture and Education (AUCE), Lebanon
 📧 Email: [ramizaiter1989@gmail.com](mailto:ramizaiter1989@gmail.com)
 
 💼 LinkedIn:
-https://linkedin.com/in/rami-zeaiter-freelancer-software-developer
+https://linkedin.com/in/rami-zeaiter
 
 💻 GitHub:
 https://github.com/ramizaiter1989
