@@ -72,7 +72,7 @@ I have worked in IT since 2013. I started in infrastructure and networks, moved 
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramizaiter1989&layout=compact&langs_count=8&exclude_repo=X-TokenList,token-list,web&hide=html,css,blade,shell&hide_border=true" alt="Top languages (public repos)" />
   <img height="165" src="https://streak-stats.demolab.com?user=ramizaiter1989&hide_border=true" alt="Contribution streak" />
 </p>
-<sub>Most of my production work is in private company repositories; the contribution graph includes it as private contributions.</sub>
+Most of my work happens in **private product repositories**: about **350 pull requests in 2026**, across a Laravel API, a React admin, a Next.js site, two Expo apps and a Python agent runtime. Domains I've shipped in: car rental & mobility · travel AI · vehicle buying (US client) · local German SMEs · Web3 · SAP ABAP.
 
 ## 🤝 Hire me
 
